@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+*.env
+
+# Database
+*.db
+*.sqlite3
+
+# ML Models (too large for Git — use Git LFS or store on cloud)
+models/*.h5
+models/*.pb
+models/*.tflite
+!models/.gitkeep
+
+# Data (large files)
+data/raw_videos/
+data/frames/
+!data/sample_frames/
+!data/.gitkeep
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Testing
+.pytest_cache/
+htmlcov/
+.coverage
+
+# Temp
+/tmp/
